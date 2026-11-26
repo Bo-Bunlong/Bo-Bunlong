@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+<title id="title">CYB0T — Bo Bunlong</title><desc id="desc">Cybersecurity student and aspiring Purple Team Engineer. Think critically. Learn by doing.</desc>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#a3ff12" stroke-opacity=".10"/></pattern></defs>
+<path fill="#070c08" d="M0 0h1200v380H0z"/><path fill="url(#grid)" d="M0 0h1200v380H0z"/>
+<path d="M18 38 40 16H490l24 18h640l28 28v268l-28 30H710l-24-18H40l-22-22Z" fill="none" stroke="#78b832" stroke-width="2"/>
+<g fill="none" stroke="#99ed13" stroke-opacity=".27" stroke-width="2"><path d="M0 90h45l35 35v150l40 40h115M0 110h30l30 30v145l48 48h155M1200 65h-110l-35 35h-70v36M1200 300h-100l-40-40h-55M1200 325h-120l-40-40h-80"/><circle cx="235" cy="315" r="5"/><circle cx="263" cy="333" r="5"/><circle cx="985" cy="136" r="5"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="115" y="90" fill="#acff14" font-size="15" letter-spacing="4">BO BUNLONG / CAMBODIA</text><text x="110" y="182" fill="#f3fff1" font-size="86" font-weight="900" letter-spacing="-4">CYB0T’S</text><text x="110" y="263" fill="#a3ff12" font-size="86" font-weight="900" letter-spacing="-4">ARCHIVE!</text><text x="115" y="309" fill="#b5c5b2" font-size="18">Think critically. Learn by doing.</text></g>
+<g transform="translate(935 190)" fill="none" stroke-width="3"><path d="M-30-116A120 120 0 0 0-30 116" stroke="#2040ff"/><path d="M30-116A120 120 0 0 1 30 116" stroke="#ff2034"/><path d="m0-85 74 43v84L0 85-74 42v-84Z" stroke="#a230ff"/><path d="m0-68 59 34v68L0 68-59-34v-68Z" stroke="#a230ff" stroke-opacity=".35"/></g>
+<text x="935" y="203" text-anchor="middle" fill="#a3ff12" font-family="monospace" font-size="32" font-weight="bold">CYB0T.</text>
+</svg>
